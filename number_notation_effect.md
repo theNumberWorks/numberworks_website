@@ -19,9 +19,9 @@ Finally, when we sought a cognitive model for this number notation effect, we fo
 
 <i class='fa fa-file'></i> See a [short slideshow](https://docs.google.com/presentation/d/1eWqp-IDwmUYXe0PTTNt2nprMQGaHI6ONMDLZVsC8sZc/edit?usp=sharing) on some parts of this project. Note that in some cases the graphs do not show the final published data.
 
-<i class='fa fa-file'></i> Krajcsi, A., Szabó, E., & Dorfberger, S. (2011). [The role of number notation in numerical processing.](https://sites.google.com/site/mathematicalcognition/home/number-notation-effect/Krajcsi_Szabo_Dorfberger_2011.pdf) Presented at the Typical and Atypical Neurocognitive Aspects of Numerical Processing, Beer Sheva, Haifa, Israel. (Poster presentation. Note that in some cases the graphs do not show the final published data.)
+<i class='fa fa-file'></i> Krajcsi, A., Szabó, E., & Dorfberger, S. (2011). [The role of number notation in numerical processing.](https://drive.google.com/file/d/10UJrXhn0lgiyjpK8fnCDVgHv7rhcfAP6/view?usp=sharing) Presented at the Typical and Atypical Neurocognitive Aspects of Numerical Processing, Beer Sheva, Haifa, Israel. (Poster presentation. Note that in some cases the graphs do not show the final published data.)
 
-<i class='fa fa-file'></i> Krajcsi, A., & Szabó, E. (2011). [Representation of multi-power numbers in preschool children.](https://sites.google.com/site/mathematicalcognition/home/number-notation-effect/Krajcsi_Szabo_2011.pdf) Presented at The developing brain: Perspectives from typical and atypical development, Granada, Spain. (Poster presentation.)
+<i class='fa fa-file'></i> Krajcsi, A., & Szabó, E. (2011). [Representation of multi-power numbers in preschool children.](https://drive.google.com/file/d/18rzvs3RaVqjN7oHHqSdhcsPlpl0u11rx/view?usp=sharing) Presented at The developing brain: Perspectives from typical and atypical development, Granada, Spain. (Poster presentation.)
 
 <i class='fa fa-link'></i> Description of the project [in Hungarian](https://sites.google.com/site/matematikaimegismeres/matematikai-megismer%C3%A9s-kutat%C3%B3csoport/sz%C3%A1mjel%C3%B6l%C3%A9s-hat%C3%A1sa-a-sz%C3%A1mfeldolgoz%C3%A1sra?authuser=0).
 
