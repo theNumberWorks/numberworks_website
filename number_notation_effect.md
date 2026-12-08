@@ -31,6 +31,4 @@ Finally, when we sought a cognitive model for this number notation effect, we fo
 
 ## Place-value handling issues in developmental dyscalculia
 
-Coming soon...
-
-<i class='fa fa-file-text'></i>  Preprint coming soon...
+<i class='fa fa-file-text'></i>  Krajcsi, A., Eszter, S., Kiss, O., & Bischof, B. (2026). Place-value structure of the Arabic number notation is a key reason why math is difficult for a subgroup of people with dyscalculia. Zenodo. [https://doi.org/10.5281/zenodo.24973248](https://doi.org/10.5281/zenodo.24973248)
