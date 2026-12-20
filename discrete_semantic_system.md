@@ -8,23 +8,29 @@ section_id: numerical_cognition
 
 Symbolic and non-symbolic numbers are thought to be processed by an evolutionarily ancient, simple representation, working according to Weber's law. This **Analog Number System (ANS)** is thought to be the very base of number understanding: its precision influences mathematical abilities, its loss impairs many aspects of number processing, and its functioning can be seen in number comparison, estimation, approximations, and so on. Hundreds of academic works support its existence and describe its properties.
 
-But there are some fundamental problems with this explanation. For example, how can we be sure that any distance effect (improving performance of a numerical task as the difference increases) is the sign of the ANS when representations with completely different architectures can also produce a distance effect, e.g., when naming pictures of objects? Or how can an imprecise system exclusively direct the performance of an exact task, like the performance of precise symbolic number comparison, while the sign of any other mechanism, which is undeniably necessary for solving the precise task, is practically invisible?
+But this explanation has some fundamental problems. For example, how can we be sure that any distance effect (improving performance of a numerical task as the difference increases) is the sign of the ANS when representations with completely different architectures can also produce a distance effect, e.g., when naming pictures of objects? Or how can an imprecise system exclusively direct the performance of an exact task, like the performance of precise symbolic number comparison, while the sign of any other mechanism, which is undeniably necessary for solving the precise task, is practically invisible?
 
 ## An alternative solution
 
-Because of these problems, we started to think about alternative representations that could explain known symbolic numerical phenomena and representations that are precise in nature. Quite intuitively, one can imagine that numbers are abstract units of thought, and they might be stored similarly to words or concepts. A representation, which we term the **Discrete Semantic System (DSS)**, similar to a conceptual network or to the mental lexicon, can account for symbolic numerical effects. (Note that the DSS is an alternative only for symbolic number processing, but not for non-symbolic processing. We still propose that non-symbolic numbers are processed by the ANS.) For example, the distance effect might rely on the gradual semantic relations of the number units in the network. Or the size effect (smaller numbers are easier to process in a comparison task) can be the result of the frequency of numbers: because lower numbers are more frequent, they can be processed more easily. Interference of some properties (e.g., space and numbers) can be the result of interference of concepts (e.g., between large-small and left-right nodes), as seen in many other conceptual interferences. This alternative explanation seemed to be surprisingly efficient at explaining all of the known symbolic numerical effects that are attributed to the classic ANS model.
+Because of these problems, we started to think about alternative representations that could explain known symbolic numerical phenomena and representations that are precise in nature. Intuitively, one can imagine numbers as abstract units of thought, stored similarly to words or concepts. A representation, which we term the **Discrete Semantic System (DSS)**, similar to a conceptual network or to the mental lexicon, can account for symbolic numerical effects. (Note that the DSS is an alternative only for symbolic number processing, but not for non-symbolic processing. We still propose that non-symbolic numbers are processed by the ANS.) For example, the distance effect might rely on the gradual semantic relations of the number units in the network. Or the size effect (smaller numbers are easier to process in a comparison task) can be the result of the frequency of numbers: because lower numbers are more frequent, they can be processed more easily. Interference of some properties (e.g., space and numbers) can be the result of interference of concepts (e.g., between large-small and left-right nodes), as seen in many other conceptual interferences. This alternative explanation seemed to be surprisingly efficient at explaining all of the known symbolic numerical effects that are attributed to the classic ANS model.
 
 ## Contrasting the two models
 
-In most cases, the classic ANS model and our alternative DSS model explain the same phenomena seemingly equally well, and it is not easy to find phenomena that could decide which explanation works better. So in several works, we started to contrast the two models, introducing new paradigms and analysis methods or critically reanalyzing already known phenomena.
+In most cases, the classic ANS model and our alternative DSS model explain the same phenomena seemingly equally well, and it is not easy to find phenomena that could decide which explanation works better. So, in several works, we have contrasted the two models, introducing new paradigms and analysis methods or critically reanalyzing already known phenomena.
 
-Here is a short summary of what we found so far.
+Here is a short summary of what we have found so far.
 
 ![A graphical review of our topics and papers investigating the DSS.](images/DSS topics and papers.svg)
 
 ### 0. Symbolic comparison effects are different than nonsymbolic comparison effects
 
 <i class='fa fa-file'></i> Krajcsi, A., Kojouharova, P., & Lengyel, G. The hybrid ANS-DSS account in a nutshell. See our summary presentation [here](https://docs.google.com/presentation/d/1pkvvC9Vd87OtdXvLnCdrsOMOH203IvhEvsuiYATrGFY/edit?usp=sharing).
+
+---
+
+A recent summary reviews the main ideas and published empirical results up to 2026.
+
+<i class='fa fa-file-text'></i> Krajcsi, A. (2026). Mental representation for simple symbolic number processing. [https://doi.org/10.5281/zenodo.25445325](https://doi.org/10.5281/zenodo.25445325).
 
 ---
 
@@ -35,18 +41,18 @@ Krajcsi, A., Kojouharova, P., & Lengyel, G. (2022). Processing Symbolic Numbers:
 
 ---
 
-In this theoretical paper, we provide simple arguments and examples to show why an imprecise, approximate representation is unlikely to account for exact, symbolic number comparison.
+In this theoretical paper, simple arguments and examples are provided to show why an imprecise, approximate representation is unlikely to account for exact, symbolic number comparison.
 
 <i class='fa fa-file-text'></i> Krajcsi, A. (2026). The Approximate Number System is an unlikely account for symbolic number comparison. [Preprint version](https://doi.org/10.31234/osf.io/6m4zw).
 
 ### 1. The symbolic numerical size effect is a frequency effect
-In the ANS model, the size effect in a comparison task is thought to be the consequence of the ratios of the values (Weber's law). In our alternative DSS model, it might be a frequency effect resulting from the uneven frequencies of numbers in everyday life. It is not trivial to test this assumption in Indo-Arabic numbers because they have been seen so many times that their perceived frequency is not easy to change. To get around this problem, in a new paradigm, new artificial numbers were learned, and the frequencies of the numbers were manipulated. We found that the size effect in a comparison task with these symbols follows the frequency of the numbers, as predicted by the DSS model.
+In the ANS model, the size effect in a comparison task is thought to reflect the ratios of the values (Weber's law). In our alternative DSS model, it might be a frequency effect resulting from the uneven frequencies of numbers in everyday life. It is not trivial to test this assumption in Indo-Arabic numbers because they have been seen so many times that their perceived frequency is not easy to change. To get around this problem, in a new paradigm, new artificial numbers were learned, and the frequencies of the numbers were manipulated. We found that the size effect in a comparison task with these symbols follows the frequency of the numbers, as predicted by the DSS model.
 
 <i class='fa fa-file-text'></i> Krajcsi, A., Lengyel, G., & Kojouharova, P. (2016). The Source of the Symbolic Numerical Distance and Size Effects. Frontiers in Psychology, 7. [https://doi.org/10.3389/fpsyg.2016.01795](https://doi.org/10.3389/fpsyg.2016.01795) or [read the preprint version](http://www.preprints.org/manuscript/201609.0025/v1)
 
 ---
 
-In a follow-up study, we investigated whether the size effect can be changed in Indo-Arabic notation with the manipulation of the frequencies of those digits in a single session. We found that the size effect changes partly but significantly with the frequency of the digits. Also, there is a stable part of the size effect that is not modified by the session frequencies.
+In a follow-up study, we investigated whether the size effect can be changed in Indo-Arabic notation by manipulating the frequencies of those digits in a single session. We found that the size effect changes partly but significantly with the frequency of the digits. Also, there is a stable part of the size effect that is not modified by the session frequencies.
 
 <i class='fa fa-file-text'></i> Kojouharova, P., & Krajcsi, A. (2019). Two components of the Indo-Arabic numerical size effect. Acta Psychologica, 192, 163–171. [https://doi.org/10.1016/j.actpsy.2018.11.009](https://doi.org/10.1016/j.actpsy.2018.11.009)
 
@@ -66,7 +72,7 @@ In a next study, we investigated whether (a) the frequency alone can account for
 <i class='fa fa-file'></i> See a [presentation](https://docs.google.com/presentation/d/1szrjgqDrMSsrdZrAeDRLK_3D7YQvguEUa9aZ5_KPdq0/edit?usp=sharing) about this work.
 
 ### 2. The symbolic numerical distance effect is an association effect
-In the classic ANS model, the distance effect of a comparison task is the consequence of the ratios of the numbers (Weber's law). In the DSS model, the distance effect might come from alternative sources; for example, it might be the consequence of some associations: larger numbers are relatively strongly associated with the concept 'large', while small numbers are relatively strongly associated with the concept 'small'. In this explanation, close numbers are hard to compare because they have similar associations with the 'large' or 'small' nodes. In an approach to contrast the two explanations, new symbols were taught, but some numbers were left out (i.e., only numbers between 1 and 3, and 7 and 9 were learned and practiced). It was found that around the 'gap', the distance effect showed a distance of 1, as predicted by the association explanation, and not by a distance of 4, as predicted by the values of those numbers, as supposed by the ANS model.
+In the classic ANS model, the distance effect of a comparison task is the consequence of the ratios of the numbers (Weber's law). In the DSS model, the distance effect might come from alternative sources; for example, it might be the consequence of some associations: larger numbers are relatively strongly associated with the concept 'large', while small numbers are relatively strongly associated with the concept 'small'. In this explanation, close numbers are hard to compare because they have similar associations with the 'large' or 'small' nodes. In an approach to contrast the two explanations, new symbols were taught, but some numbers were left out (i.e., only numbers between 1 and 3, and 7 and 9 were learned and practiced). It was found that around the 'gap', the distance effect showed a distance of 1, as predicted by the association explanation, and not a distance of 4, as predicted by the values of those numbers, as supposed by the ANS model.
 
 <i class='fa fa-file-text'></i> Krajcsi, A., & Kojouharova, P. (2017). Symbolic Numerical Distance Effect Does Not Reflect the Difference between Numbers. Frontiers in Psychology, 8. [https://doi.org/10.3389/fpsyg.2017.02013](https://doi.org/10.3389/fpsyg.2017.02013) or read the [preprint version](https://psyarxiv.com/bpy9c/).
 
@@ -100,7 +106,7 @@ The classic ANS model proposes that distance and size effects are simply two way
 <i class='fa fa-newspaper-o'></i> See a [blog post](http://www.psychonomic.org/news/news.asp?id=332300) about the work at Psychonomic Society.
 
 ### 6. Numbers interfere with discrete properties
-The ANS model can explain several numerical interferences (e.g., the interference of the numbers with the location of the response button in a numerical task, termed the SNARC effect), suggesting that the analog (continuous) number representation interferes with other analog representations, e.g., the space in the case of the SNARC effect. We were looking for interference between a number and a discrete property, the parity, where the parity is most probably not stored on an analog representation. We found that numbers interfere with parity, questioning the current analog explanations.
+The ANS model can explain several numerical interferences (e.g., the interference of the numbers with the location of the response button in a numerical task, termed the SNARC effect), suggesting that the analog (continuous) number representation interferes with other analog representations, e.g., the space in the case of the SNARC effect. We were looking for interference between a number and a discrete property, parity, where the parity is most probably not stored in an analog representation. We found that numbers interfere with parity, questioning the current analog explanations.
 
 <i class='fa fa-file-text'></i> Attila Krajcsi, Gábor Lengyel, Ákos Laczkó (2018). Interference between number magnitude and parity: Discrete representation in number processing. Experimental Psychology. 65(2), 71–83. [https://doi.org/10.1027/1618-3169/a000394](https://doi.org/10.1027/1618-3169/a000394)
 
